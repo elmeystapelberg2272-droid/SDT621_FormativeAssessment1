@@ -1,0 +1,14 @@
+C:\Users\elmey\source\repos\FA1\EmfuleniServiceAppSectionBQ1\EmfuleniServiceAppSectionBQ1\bin\Debug\net8.0\EmfuleniServiceAppSectionBQ1.exe
+C:\Users\elmey\source\repos\FA1\EmfuleniServiceAppSectionBQ1\EmfuleniServiceAppSectionBQ1\bin\Debug\net8.0\EmfuleniServiceAppSectionBQ1.deps.json
+C:\Users\elmey\source\repos\FA1\EmfuleniServiceAppSectionBQ1\EmfuleniServiceAppSectionBQ1\bin\Debug\net8.0\EmfuleniServiceAppSectionBQ1.runtimeconfig.json
+C:\Users\elmey\source\repos\FA1\EmfuleniServiceAppSectionBQ1\EmfuleniServiceAppSectionBQ1\bin\Debug\net8.0\EmfuleniServiceAppSectionBQ1.dll
+C:\Users\elmey\source\repos\FA1\EmfuleniServiceAppSectionBQ1\EmfuleniServiceAppSectionBQ1\bin\Debug\net8.0\EmfuleniServiceAppSectionBQ1.pdb
+C:\Users\elmey\source\repos\FA1\EmfuleniServiceAppSectionBQ1\EmfuleniServiceAppSectionBQ1\obj\Debug\net8.0\EmfuleniServiceAppSectionBQ1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\elmey\source\repos\FA1\EmfuleniServiceAppSectionBQ1\EmfuleniServiceAppSectionBQ1\obj\Debug\net8.0\EmfuleniServiceAppSectionBQ1.AssemblyInfoInputs.cache
+C:\Users\elmey\source\repos\FA1\EmfuleniServiceAppSectionBQ1\EmfuleniServiceAppSectionBQ1\obj\Debug\net8.0\EmfuleniServiceAppSectionBQ1.AssemblyInfo.cs
+C:\Users\elmey\source\repos\FA1\EmfuleniServiceAppSectionBQ1\EmfuleniServiceAppSectionBQ1\obj\Debug\net8.0\EmfuleniServiceAppSectionBQ1.csproj.CoreCompileInputs.cache
+C:\Users\elmey\source\repos\FA1\EmfuleniServiceAppSectionBQ1\EmfuleniServiceAppSectionBQ1\obj\Debug\net8.0\EmfuleniServiceAppSectionBQ1.dll
+C:\Users\elmey\source\repos\FA1\EmfuleniServiceAppSectionBQ1\EmfuleniServiceAppSectionBQ1\obj\Debug\net8.0\refint\EmfuleniServiceAppSectionBQ1.dll
+C:\Users\elmey\source\repos\FA1\EmfuleniServiceAppSectionBQ1\EmfuleniServiceAppSectionBQ1\obj\Debug\net8.0\EmfuleniServiceAppSectionBQ1.pdb
+C:\Users\elmey\source\repos\FA1\EmfuleniServiceAppSectionBQ1\EmfuleniServiceAppSectionBQ1\obj\Debug\net8.0\EmfuleniServiceAppSectionBQ1.genruntimeconfig.cache
+C:\Users\elmey\source\repos\FA1\EmfuleniServiceAppSectionBQ1\EmfuleniServiceAppSectionBQ1\obj\Debug\net8.0\ref\EmfuleniServiceAppSectionBQ1.dll
